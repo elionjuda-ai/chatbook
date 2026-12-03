@@ -1,0 +1,51 @@
+// Fixtures de teste para o core package
+// Isolado do projeto original — define apenas o necessário para testar buildPublicCatalog/parsePublicCatalog
+
+import type { PropertySource } from '../publicCatalog'
+
+export const TEST_PROPERTIES: PropertySource[] = [
+  {
+    id: 'casa-da-pedra',
+    name: 'Casa da Pedra',
+    slug: 'casa-da-pedra',
+    location: 'Serra da Canastra',
+    shortDescription: 'Casa rústica com vista para a serra',
+    description: 'Casa de pedra com 2 quartos, lareira e piscina natural.',
+    capacity: 2,
+    bedrooms: 1,
+    bathrooms: 1,
+    amenities: ['piscina', 'lareira', 'estacionamento'],
+    images: [{ url: '/img/casa-pedra.jpg' }],
+    pricingMode: 'both',
+    dailyRate: 450,
+    packageRate: 2500,
+    packageDetails: 'Pacote 7 noites com café da manhã',
+    cleaningFee: 150,
+    availableDates: [{ start: '2026-12-01', end: '2026-12-20' }],
+    unavailableDates: ['2026-12-25'],
+    whatsappNumber: '5516997643663',
+    active: true,
+  },
+  {
+    id: 'recanto-das-aguas',
+    name: 'Recanto das Águas',
+    slug: 'recanto-das-aguas',
+    location: 'São Roque de Minas',
+    shortDescription: 'Chácara grande para grupos',
+    description: 'Chácara com 4 quartos, cachoeira privativa e churrasqueira.',
+    capacity: 8,
+    bedrooms: 4,
+    bathrooms: 3,
+    amenities: ['cachoeira', 'churrasco', 'piscina', 'wi-fi', 'pet', 'estacionamento'],
+    images: [{ url: '/img/recanto-aguas.jpg' }],
+    pricingMode: 'package',
+    dailyRate: 850,
+    packageRate: 5000,
+    packageDetails: 'Pacote fim de semana (sexta a domingo)',
+    cleaningFee: 300,
+    availableDates: [{ start: '2026-12-01', end: '2027-01-15' }],
+    unavailableDates: [],
+    whatsappNumber: '5537988887777',
+    active: true,
+  },
+]

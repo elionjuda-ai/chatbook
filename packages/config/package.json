@@ -1,0 +1,52 @@
+{
+  "name": "@chatbook/config",
+  "version": "0.1.0",
+  "description": "Chatbook Config — painel admin para catálogo, branding, handoff e intenções",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 5174",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@chatbook/core": "^0.1.0",
+    "@chatbook/react": "^0.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.1.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^1.4.0",
+    "jsdom": "^25.0.1",
+    "oxlint": "^0.2.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.0",
+    "vitest": "^1.4.0"
+  },
+  "keywords": [
+    "chatbot",
+    "admin",
+    "config",
+    "real-estate"
+  ],
+  "author": "elionjuda-ai",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

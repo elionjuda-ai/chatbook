@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+
+# Builds
+dist/
+build/
+*.tsbuildinfo
+
+# Testes
+coverage/
+
+# Logs e temporários
+*.log
+install.err
+.DS_Store
+
+# Ambiente
+.env
+.env.*
+
+# Turborepo
+.turbo/
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
